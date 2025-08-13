@@ -1,0 +1,12 @@
+[package]
+name = "blocks_meta_monitor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+yellowstone-grpc-proto = "1"
+tonic = { version = "0.10", features = ["transport"] }
+futures-util = "0.3"
+tokio-stream = "0.1"
